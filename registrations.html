@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - My Registrations &amp; Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Event<span>Hub</span></h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="registration.html">Register</a>
+            <a href="registrations.html" class="active">My Registrations</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Dashboard &amp; Event Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Events</h3>
+                    <p id="totalEvents">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Registrations</h3>
+                    <p id="totalRegistrations">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Technical Events</h3>
+                    <p id="technicalEvents">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Cultural Events</h3>
+                    <p id="culturalEvents">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Cancelled Registrations</h3>
+                    <p id="cancelledRegistrations">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>My Registrations</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Registration ID</th>
+                            <th>Participant Name</th>
+                            <th>Email Address</th>
+                            <th>Selected Event</th>
+                            <th>Registration Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="registrationsTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="regModal" class="modal" onclick="closeRegModalOnBackdrop(event)">
+        <div class="modal-content">
+            <h3>Registration &amp; Event Details</h3>
+            <div id="regModalBody"></div>
+            <div class="card-actions">
+                <button type="button" class="btn-secondary" onclick="closeRegModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h2>Contact Us</h2>
+        <p>Email: eventhub@gmail.com | Phone: 9876543210</p>
+        <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a>
+        </div>
+        <p>© 2026 EventHub. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

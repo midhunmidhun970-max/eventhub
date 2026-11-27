@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Event<span>Hub</span></h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="registration.html" class="active">Register</a>
+            <a href="registrations.html">My Registrations</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Event Registration Form</h2>
+        <p>Fill in the details below to register for an upcoming event.</p>
+
+        <div id="successMessage" class="success-box"></div>
+
+        <form id="registrationForm" novalidate>
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                <span id="nameError" class="error-msg"></span>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                <span id="emailError" class="error-msg"></span>
+
+                <label for="mobile">Mobile Number:</label>
+                <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile number" maxlength="10" required>
+                <span id="mobileError" class="error-msg"></span>
+
+                <label>Gender:</label><br>
+                <label class="inline-option"><input type="radio" name="gender" value="Male"> Male</label>
+                <label class="inline-option"><input type="radio" name="gender" value="Female"> Female</label>
+                <label class="inline-option"><input type="radio" name="gender" value="Other"> Other</label>
+                <span id="genderError" class="error-msg"></span>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <label for="department">Department:</label>
+                <select id="department" name="department" required>
+                    <option value="">Select Department</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Electrical">Electrical</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="Civil">Civil</option>
+                </select>
+                <span id="departmentError" class="error-msg"></span>
+
+                <label for="year">Year of Study:</label>
+                <select id="year" name="year" required>
+                    <option value="">Select Year</option>
+                    <option value="First Year">First Year</option>
+                    <option value="Second Year">Second Year</option>
+                    <option value="Third Year">Third Year</option>
+                    <option value="Fourth Year">Fourth Year</option>
+                </select>
+                <span id="yearError" class="error-msg"></span>
+
+            </fieldset>
+
+<fieldset>
+    <legend>Event Information</legend>
+
+    <label for="selectedEvent">Select Event:</label>
+    <select id="selectedEvent" name="event" required>
+        <option value="">Select Event</option>
+        <option value="Web Development Workshop">Web Development Workshop</option>
+        <option value="Python Seminar">Python Seminar</option>
+        <option value="Coding Competition">Coding Competition</option>
+        <option value="Arts Festival">Arts Festival</option>
+        <option value="Career Guidance">Career Guidance</option>
+    </select>
+    <span id="eventError" class="error-msg"></span>
+
+</fieldset>
+
+    <fieldset>
+        <legend>Areas of Interest</legend>
+
+    <label class="inline-option"><input type="checkbox" name="interest" value="Web Development"> Web Development</label><br>
+    <label class="inline-option"><input type="checkbox" name="interest" value="Artificial Intelligence"> Artificial Intelligence</label><br>
+    <label class="inline-option"><input type="checkbox" name="interest" value="Programming"> Programming</label><br>
+    <label class="inline-option"><input type="checkbox" name="interest" value="Design"> Design</label><br>
+    <label class="inline-option"><input type="checkbox" name="interest" value="Management"> Management</label>
+    <span id="interestError" class="error-msg"></span>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Additional Information</legend>
+
+        <label for="comments">Additional Comments:</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Any questions or special requirements..."></textarea>
+
+    </fieldset>
+
+    <input type="submit" value="Submit Registration">
+    <input type="reset" value="Clear Form" onclick="clearErrors()">
+
+</form>
+
+</main>
+
+<footer>
+<h2>Contact Us</h2>
+<p>Email: eventhub@gmail.com | Phone: 9876543210</p>
+<div class="social-links">
+    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a>
+</div>
+<p>© 2026 EventHub. All Rights Reserved.</p>
+</footer>
+
+    <script src="js/registration.js"></script>
+
+</body>
+</html>

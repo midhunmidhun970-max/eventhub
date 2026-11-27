@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Events</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Event<span>Hub</span></h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html" class="active">Events</a>
+            <a href="registration.html">Register</a>
+            <a href="registrations.html">My Registrations</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Explore Events</h2>
+
+<section class="filter-section">
+    <h3>Search &amp; Filter Events</h3>
+
+    <div class="filter-bar">
+        <div class="filter-group">
+            <label for="searchInput">Search by Event Name:</label>
+            <input type="text" id="searchInput" placeholder="Enter event name..." onkeyup="filterAndSearchEvents()">
+        </div>
+
+        <div class="filter-group">
+            <label for="categoryFilter">Filter by Category:</label>
+            <select id="categoryFilter" onchange="filterAndSearchEvents()">
+                <option value="All">All Categories</option>
+                <option value="Technical Workshop">Technical Workshop</option>
+                <option value="Seminar">Seminar</option>
+                <option value="Coding Competition">Coding Competition</option>
+                <option value="Cultural Event">Cultural Event</option>
+                <option value="Career Development">Career Development</option>
+            </select>
+        </div>
+    </div>
+</section>
+
+        <section>
+            <h2>Available Events</h2>
+            <div id="eventList" class="events-grid"></div>
+        </section>
+
+    </main>
+
+<div id="eventModal" class="modal" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-content">
+        <h3 id="modalTitle">Event Details</h3>
+        <p><strong>Category:</strong> <span id="modalCategory"></span></p>
+        <p><strong>Date:</strong> <span id="modalDate"></span></p>
+        <p><strong>Venue:</strong> <span id="modalVenue"></span></p>
+        <p><strong>Fee:</strong> <span id="modalFee"></span></p>
+        <p><strong>Description:</strong> <span id="modalDescription"></span></p>
+        <div class="card-actions">
+            <button type="button" id="modalRegisterBtn">Register Now</button>
+            <button type="button" class="btn-secondary" onclick="closeEventModal()">Close</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <h2>Contact Us</h2>
+    <p>Email: eventhub@gmail.com | Phone: 9876543210</p>
+    <div class="social-links">
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a>
+    </div>
+    <p>© 2026 EventHub. All Rights Reserved.</p>
+</footer>
+
+    <script src="js/events.js"></script>
+
+</body>
+</html>

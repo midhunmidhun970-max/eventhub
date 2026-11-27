@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Event<span>Hub</span></h1>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="events.html">Events</a>
+            <a href="registration.html">Register</a>
+            <a href="registrations.html">My Registrations</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <img src="images/banner.jpg" alt="EventHub - Discover, Register, Participate" class="banner-img">
+            <div class="banner-content">
+                <h2>Welcome to EventHub</h2>
+                <p>Discover Events, Learn New Skills and Make Memories!</p>
+                <p>Explore exciting campus workshops, seminars, coding competitions, cultural programmes, and career development sessions.</p>
+                <a href="events.html" class="btn">Explore Events</a>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h2>About EventHub</h2>
+            <p>
+                EventHub is the institution's centralized event management and registration portal for students and faculty members.
+                From hands-on technical workshops and coding contests to expert seminars, arts festivals, and career guidance sessions,
+                EventHub makes it easy to browse upcoming activities, inspect event details, and manage your registrations online.
+            </p>
+        </section>
+
+        <section>
+            <h2>Upcoming Events</h2>
+
+            <div class="events-grid">
+
+    <article>
+        <div>
+            <img src="images/workshop.jpg" alt="Web Development Workshop" class="event-img">
+            <h3>Web Development Workshop</h3>
+            <p><strong>Category:</strong> Technical Workshop</p>
+            <p><strong>Date:</strong> 10 December 2026</p>
+            <p><strong>Venue:</strong> Seminar Hall</p>
+            <p><strong>Description:</strong> Learn HTML, CSS and JavaScript by building responsive web pages.</p>
+            <p><strong>Fee:</strong> ₹200</p>
+        </div>
+        <div class="card-actions">
+            <a href="events.html" class="btn btn-secondary">View Details</a>
+            <a href="registration.html" class="btn" onclick="localStorage.setItem('selectedEvent', 'Web Development Workshop')">Register Now</a>
+        </div>
+    </article>
+
+    <article>
+        <div>
+            <img src="images/seminar.jpg" alt="Python Seminar" class="event-img">
+            <h3>Python Seminar</h3>
+            <p><strong>Category:</strong> Seminar</p>
+            <p><strong>Date:</strong> 15 December 2026</p>
+            <p><strong>Venue:</strong> Auditorium</p>
+            <p><strong>Description:</strong> Introduction to Python programming and modern real-world applications.</p>
+            <p><strong>Fee:</strong> ₹100</p>
+        </div>
+        <div class="card-actions">
+            <a href="events.html" class="btn btn-secondary">View Details</a>
+            <a href="registration.html" class="btn" onclick="localStorage.setItem('selectedEvent', 'Python Seminar')">Register Now</a>
+        </div>
+    </article>
+
+    <article>
+        <div>
+            <div class="event-placeholder">
+                <span>Coding Competition</span>
+                <strong>&lt;/&gt; Code Challenge 2026</strong>
+            </div>
+            <h3>Coding Competition</h3>
+            <p><strong>Category:</strong> Coding Competition</p>
+            <p><strong>Date:</strong> 20 December 2026</p>
+            <p><strong>Venue:</strong> Computer Lab</p>
+            <p><strong>Description:</strong> Test your problem-solving and programming skills against peers.</p>
+            <p><strong>Fee:</strong> ₹150</p>
+        </div>
+        <div class="card-actions">
+            <a href="events.html" class="btn btn-secondary">View Details</a>
+            <a href="registration.html" class="btn" onclick="localStorage.setItem('selectedEvent', 'Coding Competition')">Register Now</a>
+        </div>
+    </article>
+
+    <article>
+        <div>
+            <img src="images/cultural_event.jpg" alt="Arts Festival" class="event-img">
+            <h3>Arts Festival</h3>
+            <p><strong>Category:</strong> Cultural Event</p>
+            <p><strong>Date:</strong> 25 December 2026</p>
+            <p><strong>Venue:</strong> College Ground</p>
+            <p><strong>Description:</strong> Celebrate culture, music, dance, and creativity on campus.</p>
+            <p><strong>Fee:</strong> Free</p>
+        </div>
+        <div class="card-actions">
+            <a href="events.html" class="btn btn-secondary">View Details</a>
+            <a href="registration.html" class="btn" onclick="localStorage.setItem('selectedEvent', 'Arts Festival')">Register Now</a>
+        </div>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: eventhub@gmail.com | Phone: 9876543210</p>
+        <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a>
+        </div>
+        <p>© 2026 EventHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
